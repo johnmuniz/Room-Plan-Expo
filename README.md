@@ -135,7 +135,3 @@ If you encounter connection issues:
 1. Ensure your device and computer are on the same network
 2. Try using the tunnel connection with `--tunnel` flag
 3. Clear cache with `npx expo start -c`
-
-## License
-
-This project is licensed under the MIT License.
